@@ -1,6 +1,6 @@
 = Overview =
 
-The Maven repository for LDAP SDK is located at https://github.com/dogtagpki/repo/tree/maven.
+The Maven repository for IdM Console Framework is located at https://github.com/dogtagpki/repo/tree/maven.
 
 WARNING: This is still under construction.
 
