@@ -1,3 +1,2 @@
-= Repositories =
-
+* link:Maven-Repository[Maven Repository]
 * link:https://dev.azure.com/dogtagpki/idm-console-framework[Azure DevOps Repository]
