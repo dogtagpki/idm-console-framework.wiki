@@ -2,7 +2,7 @@
 
 Welcome to IDM Console Framework’s GitHub Wiki!
 
-Please note that IDM Console Framework 2.1 has been merged into link:https://github.com/dogtagpki/pki[PKI] 11.6.
+Please note that IDM Console Framework 2.2 has been merged into link:https://github.com/dogtagpki/pki[PKI] 11.6.
 This wiki contains information for older versions.
 
 = Issues =
